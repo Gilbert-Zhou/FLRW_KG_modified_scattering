@@ -1,0 +1,18 @@
+import PDE.Analysis.Fourier.WeakDerivatives
+import Mathlib.Analysis.Distribution.FourierMultiplier
+#check MeasureTheory.Lp.smulLeft_toTemperedDistribution_eq_iff
+#print axioms MeasureTheory.Lp.smulLeft_toTemperedDistribution_eq_iff
+#check MeasureTheory.Lp.fourier_toTemperedDistribution_eq
+#print axioms MeasureTheory.Lp.fourier_toTemperedDistribution_eq
+#check PDE.Analysis.Fourier.coe_unitaryFourier
+#print axioms PDE.Analysis.Fourier.coe_unitaryFourier
+#check TemperedDistribution.laplacian_eq_fourierMultiplierCLM
+#print axioms TemperedDistribution.laplacian_eq_fourierMultiplierCLM
+#check TemperedDistribution.laplacian_apply_apply
+#print axioms TemperedDistribution.laplacian_apply_apply
+#check SchwartzMap.dense_hasCompactSupport
+#print axioms SchwartzMap.dense_hasCompactSupport
+#check SchwartzMap.laplacian_eq_sum
+#print axioms SchwartzMap.laplacian_eq_sum
+#check SchwartzMap.lineDerivOp_apply
+#print axioms SchwartzMap.lineDerivOp_apply

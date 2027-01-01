@@ -1,0 +1,8 @@
+import PDE.Analysis.MeasureTheory.Lp.JointRepresentative.Trajectory
+open MeasureTheory
+#check StronglyMeasurable.exists_stronglyMeasurable_jointLpRepresentative
+#check Continuous.locallyIntegrable_jointLpRepresentative
+#check Integrable.integrable_jointLpRepresentative
+#print axioms StronglyMeasurable.exists_stronglyMeasurable_jointLpRepresentative
+#print axioms Continuous.locallyIntegrable_jointLpRepresentative
+#print axioms Integrable.integrable_jointLpRepresentative

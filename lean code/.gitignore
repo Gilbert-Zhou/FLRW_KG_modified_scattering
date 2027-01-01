@@ -1,0 +1,14 @@
+/.lake/
+/Scratch/
+/Archive/
+/FLRW_Lean.zip
+/Evidence/KernelGraph.tsv
+/Evidence/FiniteEnergy/Delta.tsv
+__pycache__/
+*.pyc
+*.olean
+*.ilean
+*.aux
+*.log
+*.out
+*.synctex.gz

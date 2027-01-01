@@ -1,0 +1,9 @@
+# The original acceptance digests cover raw bytes, including line endings.
+* -text
+*.pdf binary
+*.md text eol=lf
+*.yml text eol=lf
+*.py text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+Vendor/README.md -text

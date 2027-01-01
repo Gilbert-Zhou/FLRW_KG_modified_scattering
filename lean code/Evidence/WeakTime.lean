@@ -1,0 +1,14 @@
+import PDE.Analysis.Evolution.Time.WeakDerivative.IntegralIdentity
+import Mathlib.Analysis.Distribution.AEEqOfIntegralContDiff
+open PDE.Analysis.Evolution HasWeakTimeDerivativeOn
+
+#check integral_eq_sub_of_continuousOn
+#check of_integral_smul_eq
+#check integrable_smul_test
+#check HasWeakTimeDerivativeOn.mono
+#check ae_eq_zero_of_integral_contDiff_smul_eq_zero
+#print axioms integral_eq_sub_of_continuousOn
+#print axioms of_integral_smul_eq
+#print axioms integrable_smul_test
+#print axioms HasWeakTimeDerivativeOn.mono
+#print axioms ae_eq_zero_of_integral_contDiff_smul_eq_zero
